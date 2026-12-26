@@ -1,10 +1,10 @@
 # Summer 2027 internships (US): product, data, design, business and software
 
-### 109 open roles · 0 posted in the last 48 hours
+### 97 open roles · 0 posted in the last 48 hours
 
 Internships and co-ops in **product management, data and AI, design, business and marketing, and software**, posted in the last 3 weeks, read straight from more than 15,000 company career sites (Greenhouse, Lever, Ashby, Workday and the big tech career sites). **Updated every hour.** Most internship lists cover software only; this one covers the rest too.
 
-Last update: December 26, 2026, 03:25 UTC
+Last update: December 26, 2026, 10:39 UTC
 
 > [!TIP]
 > **Star this repo** to keep it handy. It rewrites itself every hour, newest roles on top.
@@ -16,9 +16,9 @@ Want these the hour they're posted, for your role and city? [Find your role firs
 ## Jump to
 
 - [Product management](#product-management) (3)
-- [Data, analytics and AI](#data-analytics-and-ai) (17)
+- [Data, analytics and AI](#data-analytics-and-ai) (12)
 - [Design](#design) (3)
-- [Business, marketing and finance](#business-marketing-and-finance) (67)
+- [Business, marketing and finance](#business-marketing-and-finance) (60)
 - [Software engineering](#software-engineering) (19)
 
 ## Product management
@@ -34,10 +34,6 @@ Want these the hour they're posted, for your role and city? [Find your role firs
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
 | [DFO Referrals](https://findyourrolefirst.click/companies/dfo-referrals) | Data & AI Intern | New York City, NY | 2d | [Apply](https://job-boards.greenhouse.io/dforeferrals/jobs/6301296004) |
-| [Neurocrine](https://findyourrolefirst.click/companies/neurocrine) | Pipeline Commercial Insights and Analytics Intern | US CA San Diego One Paseo | 3d | [Apply](https://neurocrine.wd5.myworkdayjobs.com/neurocrinecareers/job/US-CA-San-Diego-One-Paseo/Pipeline-Commercial-Insights-and-Analytics-Intern_R7531) |
-| [Neurocrine](https://findyourrolefirst.click/companies/neurocrine) | Omnichannel Analytics Intern | US CA San Diego One Paseo | 3d | [Apply](https://neurocrine.wd5.myworkdayjobs.com/neurocrinecareers/job/US-CA-San-Diego-One-Paseo/Omnichannel-Analytics-Intern_R7582) |
-| [Neurocrine](https://findyourrolefirst.click/companies/neurocrine) | Clinical Solutions Data Engineering Intern | US CA San Diego | 3d | [Apply](https://neurocrine.wd5.myworkdayjobs.com/neurocrinecareers/job/US-CA-San-Diego/Clinical-Solutions-Data-Engineering-Intern_R7597) |
-| [Neurocrine](https://findyourrolefirst.click/companies/neurocrine) | R&D IT Analyst & Applied AI Intern | US CA San Diego | 3d | [Apply](https://neurocrine.wd5.myworkdayjobs.com/neurocrinecareers/job/US-CA-San-Diego/R-D-IT-Analyst---Applied-AI-Intern_R7599) |
 | [Waymo](https://findyourrolefirst.click/companies/waymo) | 2027 Summer Intern,  MS/PhD, Machine Learning Intern 🛂 | Mountain View, California | 3d | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8508232) |
 | [Airbnb](https://findyourrolefirst.click/companies/airbnb) | Data Science Intern, Guest & Host \(PhD\) 🛂 | San Francisco, CA | 4d | [Apply](https://careers.airbnb.com/positions/8506861?gh_jid=8506861) |
 | [Element Biosciences](https://findyourrolefirst.click/companies/element-biosciences) | AI Intern | San Diego - Headquarters | 7d | [Apply](https://job-boards.greenhouse.io/elementbiosciences/jobs/6293625004) |
@@ -48,7 +44,6 @@ Want these the hour they're posted, for your role and city? [Find your role firs
 | [Angi](https://findyourrolefirst.click/companies/angi) | Data Engineering Intern | Remote - United States | 10d | [Apply](https://jobs.ashbyhq.com/angi/e8e186ed-5d32-4783-9c6a-7d5ad706a531/application) |
 | [Legend Biotech US](https://findyourrolefirst.click/companies/legend-biotech-us) | Process Data Analyst Intern | Somerset, New Jersey, United States | 15d | [Apply](https://job-boards.greenhouse.io/legendcareers/jobs/4762662005) |
 | [Legend Biotech US](https://findyourrolefirst.click/companies/legend-biotech-us) | Translational Data Science Intern | Somerset, New Jersey, United States | 15d | [Apply](https://job-boards.greenhouse.io/legendcareers/jobs/4762580005) |
-| [Alliance](https://findyourrolefirst.click/companies/alliance) | AI & Data Analytics Intern - Summer 2027 - Irving, TX or Franklin, TN | Franklin Tennessee   United States of America \(\+1 more\) | 16d | [Apply](https://alliance.wd3.myworkdayjobs.com/nissanprivateexternal/job/Franklin-Tennessee---United-States-of-America/AI---Data-Analytics-Intern---Summer-2027---Irving--TX-or-Franklin--TN_R00214223-1) |
 | [Menasha](https://findyourrolefirst.click/companies/menasha) | Supply Chain Analytics Intern | Neenah, Wisconsin | 16d | [Apply](https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Neenah-Wisconsin/Supply-Chain-Analytics-Intern_R16455-1) |
 
 ## Design
@@ -69,17 +64,10 @@ Want these the hour they're posted, for your role and city? [Find your role firs
 | [DFO Referrals](https://findyourrolefirst.click/companies/dfo-referrals) | Marine Operations Intern | New York City, NY | 2d | [Apply](https://job-boards.greenhouse.io/dforeferrals/jobs/6301897004) |
 | [Attain Sports](https://findyourrolefirst.click/companies/attain-sports) | Summer 2027 Marketing Intern - Frederick Keys | Frederick, MD | 2d | [Apply](https://job-boards.greenhouse.io/attainsports/jobs/5519769008) |
 | [Clera](https://findyourrolefirst.click/companies/clera) | Growth & Marketing Intern / New Graduate | San Francisco | 2d | [Apply](https://jobs.ashbyhq.com/Clera/e7f0b930-50a7-46cf-b926-aa2d6df39851/application) |
-| [Dataiku](https://findyourrolefirst.click/companies/dataiku) | Finance Intern, Tax, Treasury and Accounts Payable | United States, New York | 2d | [Apply](https://job-boards.greenhouse.io/dataiku/jobs/6304228004) |
-| [AppLovin](https://findyourrolefirst.click/companies/applovin) | Creator Operations Intern 🛂 | San Francisco, CA | 2d | [Apply](https://boards.greenhouse.io/applovin/jobs/4738367006?gh_jid=4738367006) |
-| [Neurocrine](https://findyourrolefirst.click/companies/neurocrine) | Business Development and Corporate Strategy Intern | US CA San Diego | 3d | [Apply](https://neurocrine.wd5.myworkdayjobs.com/neurocrinecareers/job/US-CA-San-Diego/Business-Development-and-Corporate-Strategy-Intern_R7529) |
-| [Neurocrine](https://findyourrolefirst.click/companies/neurocrine) | Clinical Operations Intern | US CA San Diego | 3d | [Apply](https://neurocrine.wd5.myworkdayjobs.com/neurocrinecareers/job/US-CA-San-Diego/Clinical-Operations-Intern_R7564) |
-| [Neurocrine](https://findyourrolefirst.click/companies/neurocrine) | Commercial Field Operations Intern | US CA San Diego One Paseo | 3d | [Apply](https://neurocrine.wd5.myworkdayjobs.com/neurocrinecareers/job/US-CA-San-Diego-One-Paseo/Commercial-Field-Operations-Intern_R7583) |
-| [Neurocrine](https://findyourrolefirst.click/companies/neurocrine) | INGREZZA NeuroPsych Marketing Intern | US CA San Diego One Paseo | 3d | [Apply](https://neurocrine.wd5.myworkdayjobs.com/neurocrinecareers/job/US-CA-San-Diego-One-Paseo/INGREZZA-NeuroPsych-Marketing-Intern_R7585) |
-| [Neurocrine](https://findyourrolefirst.click/companies/neurocrine) | LTC Marketing Intern | US CA San Diego One Paseo | 3d | [Apply](https://neurocrine.wd5.myworkdayjobs.com/neurocrinecareers/job/US-CA-San-Diego-One-Paseo/LTC-Marketing-Intern_R7588) |
+| [Dataiku](https://findyourrolefirst.click/companies/dataiku) | Finance Intern, Tax, Treasury and Accounts Payable | United States, New York | 3d | [Apply](https://job-boards.greenhouse.io/dataiku/jobs/6304228004) |
+| [AppLovin](https://findyourrolefirst.click/companies/applovin) | Creator Operations Intern 🛂 | San Francisco, CA | 3d | [Apply](https://boards.greenhouse.io/applovin/jobs/4738367006?gh_jid=4738367006) |
 | [Hadrian Automation](https://findyourrolefirst.click/companies/hadrian-automation) | Strategy & Operations Intern | Los Angeles, CA | 3d | [Apply](https://jobs.ashbyhq.com/hadrian-automation/5925a75f-1022-4ea0-8564-9a5ebbbe9210/application) |
 | [MongoDB](https://findyourrolefirst.click/companies/mongodb) | 2027 - Sales Intern, US 🛂 | Austin; New York City | 3d | [Apply](https://www.mongodb.com/careers/job/?gh_jid=8446166) |
-| [Taylormorrison](https://findyourrolefirst.click/companies/taylormorrison) | Sales Intern | AZ - Phoenix Division Office: 4900 N. Scottsdale Road, Suite | 4d | [Apply](https://taylormorrison.wd1.myworkdayjobs.com/taylormorrisoncareers/job/AZ---Phoenix-Division-Office-4900-N-Scottsdale-Road-Suite-2000-Scottsdale-AZ-85251/Sales-Intern_R0014656-1) |
-| [Taylormorrison](https://findyourrolefirst.click/companies/taylormorrison) | Finance Intern | AZ - Phoenix Division Office: 4900 N. Scottsdale Road, Suite | 4d | [Apply](https://taylormorrison.wd1.myworkdayjobs.com/taylormorrisoncareers/job/AZ---Phoenix-Division-Office-4900-N-Scottsdale-Road-Suite-2000-Scottsdale-AZ-85251/Finance-Intern_R0014660) |
 | [Selfhelp](https://findyourrolefirst.click/companies/selfhelp) | Credit Union Branch Operations Intern | FL-Apopka | 4d | [Apply](https://selfhelp.wd108.myworkdayjobs.com/self_help_careers/job/FL-Apopka/Credit-Union-Branch-Operations-Intern_R-100604) |
 | [Element Biosciences](https://findyourrolefirst.click/companies/element-biosciences) | Sales Operations Intern | San Diego - Headquarters | 4d | [Apply](https://job-boards.greenhouse.io/elementbiosciences/jobs/6293636004) |
 | [Clera](https://findyourrolefirst.click/companies/clera) | Strategic Operations Intern | San Francisco | 4d | [Apply](https://jobs.ashbyhq.com/Clera/c7034e21-ca7a-4df3-9c1c-7930849a8c1c/application) |
@@ -100,6 +88,7 @@ Want these the hour they're posted, for your role and city? [Find your role firs
 | [Hudl](https://findyourrolefirst.click/companies/hudl) | Sales Intern | Lincoln, NE, United States | 9d | [Apply](https://job-boards.greenhouse.io/hudl/jobs/8487381) |
 | [Cartech](https://findyourrolefirst.click/companies/cartech) | Operations Finance Intern | Latrobe, PA | 9d | [Apply](https://cartech.wd5.myworkdayjobs.com/ctcexternal/job/Latrobe-PA/Operations-Finance-Intern_27115) |
 | [Xenergy](https://findyourrolefirst.click/companies/xenergy) | Operations Intern | Oak Ridge, TN | 9d | [Apply](https://xenergy.wd5.myworkdayjobs.com/x-energyus/job/Oak-Ridge-TN/Operations-Intern_R101529-2) |
+| Tbkbank | Compliance Innovation & Operations Intern | Dallas, TX | 9d | [Apply](https://tbkbank.wd1.myworkdayjobs.com/tfin/job/Dallas-TX/Compliance-Innovation---Operations-Intern_REQ-5153) |
 | [Learfield](https://findyourrolefirst.click/companies/learfield) | Brand Strategy Intern | Dallas, TX | 9d | [Apply](https://learfield.wd5.myworkdayjobs.com/learfield/job/Dallas-TX/Brand-Strategy-Intern_R101678-1) |
 | Nory | Marketing Intern \(US\) | New York | 9d | [Apply](https://jobs.ashbyhq.com/nory/0f394cd4-a663-4608-a1da-2aa45e4adaa2/application) |
 | [AMOREPACIFIC US, INC](https://findyourrolefirst.click/companies/amorepacific-us-inc) | LANEIGE Social Media Marketing Intern | New York NY | 9d | [Apply](https://job-boards.greenhouse.io/amorepacificusinc/jobs/4556337009) |
@@ -107,7 +96,6 @@ Want these the hour they're posted, for your role and city? [Find your role firs
 | [Corcept Therapeutics](https://findyourrolefirst.click/companies/corcept-therapeutics) | Clinical Operations Intern | Redwood City, California, United States | 10d | [Apply](https://www.corcept.com/careers/current-opportunities/?gh_jid=6292418004) |
 | [Corcept Therapeutics](https://findyourrolefirst.click/companies/corcept-therapeutics) | Clinical Trial Safety Operations Intern | Redwood City, California, United States | 10d | [Apply](https://www.corcept.com/careers/current-opportunities/?gh_jid=6290456004) |
 | [Corcept Therapeutics](https://findyourrolefirst.click/companies/corcept-therapeutics) | Development Operations Intern | Redwood City, California, United States | 10d | [Apply](https://www.corcept.com/careers/current-opportunities/?gh_jid=6290290004) |
-| [Pgatour](https://findyourrolefirst.click/companies/pgatour) | Golf Operations Intern \(Full Time\) | Memphis, TN | 11d | [Apply](https://pgatour.wd5.myworkdayjobs.com/tpcexternal/job/Memphis-TN/Golf-Operations-Intern--Full-Time-_R015752) |
 | Empire State Realty Trust | OTA Sales Intern | New York, New York, United States | 11d | [Apply](https://jobs.lever.co/esrtreit/d6b5fe16-474c-4a48-8433-6f6151e429c0/apply) |
 | [Hrone](https://findyourrolefirst.click/companies/hrone) | Operations Intern | PAM-TONTITOWN, AR | 12d | [Apply](https://hrone.wd1.myworkdayjobs.com/pam_transport/job/PAM-TONTITOWN-AR/Operations-Intern_JR134920) |
 | [Amh](https://findyourrolefirst.click/companies/amh) | HOA Operations Intern | Las Vegas, NV | 12d | [Apply](https://amh.wd12.myworkdayjobs.com/External_Careers/job/Las-Vegas-NV/HOA-Operations-Intern_JR102512) |
@@ -153,7 +141,7 @@ Want these the hour they're posted, for your role and city? [Find your role firs
 | [Forward](https://findyourrolefirst.click/companies/forward) | Software Engineer Intern, Java – Apps Team | Santa Clara | 16d | [Apply](https://job-boards.greenhouse.io/forwardnetworks/jobs/8228746003) |
 | [Trace3](https://findyourrolefirst.click/companies/trace3) | Software Engineer Intern | Colorado Springs, CO | 18d | [Apply](https://job-boards.greenhouse.io/trace3/jobs/8460690?gh_jid=8460690) |
 | [CodeRabbit](https://findyourrolefirst.click/companies/coderabbit) | Software Engineer - Intern | San Francisco | 18d | [Apply](https://jobs.ashbyhq.com/coderabbit/3e1860f2-46d9-4141-8618-ea8491e2723a/application) |
-| [Microsoft](https://findyourrolefirst.click/companies/microsoft) | Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA 🛂 | Redmond, WA, US | 18d | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557114913) |
+| [Microsoft](https://findyourrolefirst.click/companies/microsoft) | Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA 🛂 | Redmond, WA, US | 19d | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557114913) |
 
 ---
 
