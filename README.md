@@ -1,10 +1,10 @@
 # Summer 2027 internships (US): product, data, design, business and software
 
-### 85 open roles · 5 posted in the last 48 hours
+### 88 open roles · 4 posted in the last 48 hours
 
 Internships and co-ops in **product management, data and AI, design, business and marketing, and software**, posted in the last 3 weeks, read straight from more than 15,000 company career sites (Greenhouse, Lever, Ashby, Workday and the big tech career sites). **Updated every hour.** Most internship lists cover software only; this one covers the rest too.
 
-Last update: December 29, 2026, 04:59 UTC
+Last update: December 29, 2026, 14:00 UTC
 
 > [!TIP]
 > **Star this repo** to keep it handy. It rewrites itself every hour, newest roles on top.
@@ -17,9 +17,9 @@ Want these the hour they're posted, for your role and city? [Find your role firs
 
 - [Product management](#product-management) (3)
 - [Data, analytics and AI](#data-analytics-and-ai) (11)
-- [Design](#design) (2)
-- [Business, marketing and finance](#business-marketing-and-finance) (52)
-- [Software engineering](#software-engineering) (17)
+- [Design](#design) (3)
+- [Business, marketing and finance](#business-marketing-and-finance) (53)
+- [Software engineering](#software-engineering) (18)
 
 ## Product management
 
@@ -36,7 +36,7 @@ Want these the hour they're posted, for your role and city? [Find your role firs
 | [DFO Referrals](https://findyourrolefirst.click/companies/dfo-referrals) | Data & AI Intern | New York City, NY | 5d | [Apply](https://job-boards.greenhouse.io/dforeferrals/jobs/6301296004) |
 | [Waymo](https://findyourrolefirst.click/companies/waymo) | 2027 Summer Intern,  MS/PhD, Machine Learning Intern 🛂 | Mountain View, California | 6d | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8508232) |
 | [Airbnb](https://findyourrolefirst.click/companies/airbnb) | Data Science Intern, Guest & Host \(PhD\) 🛂 | San Francisco, CA | 7d | [Apply](https://careers.airbnb.com/positions/8506861?gh_jid=8506861) |
-| [Element Biosciences](https://findyourrolefirst.click/companies/element-biosciences) | AI Intern | San Diego - Headquarters | 10d | [Apply](https://job-boards.greenhouse.io/elementbiosciences/jobs/6293625004) |
+| [Element Biosciences](https://findyourrolefirst.click/companies/element-biosciences) | AI Intern | San Diego - Headquarters | 11d | [Apply](https://job-boards.greenhouse.io/elementbiosciences/jobs/6293625004) |
 | [Pika](https://findyourrolefirst.click/companies/pika) | Growth Analytics Intern, Applied AI | Palo Alto HQ | 11d | [Apply](https://jobs.ashbyhq.com/pika/07a2b29b-2b3e-49ab-8faf-83a63b796153/application) |
 | Empire State Realty Trust | AI Intern | New York, New York, United States | 13d | [Apply](https://jobs.lever.co/esrtreit/86ac6ccc-33d8-4130-8cf2-969a9a78c18d/apply) |
 | [Angi](https://findyourrolefirst.click/companies/angi) | Data Engineering Intern | Remote - United States | 13d | [Apply](https://jobs.ashbyhq.com/angi/e8e186ed-5d32-4783-9c6a-7d5ad706a531/application) |
@@ -50,16 +50,16 @@ Want these the hour they're posted, for your role and city? [Find your role firs
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
 | [Oscar Health](https://findyourrolefirst.click/companies/oscar-health) | Product Design Intern | New York, New York, United States | 7d | [Apply](https://oscarhealth.com/careers/jobs?gh_jid=8484120) |
+| [Learfield](https://findyourrolefirst.click/companies/learfield) | Graphic Design Intern | Atlanta, GA | 11d | [Apply](https://learfield.wd5.myworkdayjobs.com/learfield/job/Atlanta-GA/Graphic-Design-Intern_R101703) |
 | [GoFundMe](https://findyourrolefirst.click/companies/gofundme) | Product Design Intern \(2027\) | San Francisco, CA | 14d | [Apply](https://job-boards.greenhouse.io/gofundme/jobs/8380503) |
 
 ## Business, marketing and finance
 
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
-| [Codal](https://findyourrolefirst.click/companies/codal) | Sales Intern - Summer 2027 Internship | Chicago, IL | 7h | [Apply](https://codal.jobs?gh_jid=5520835008) |
-| [Clera](https://findyourrolefirst.click/companies/clera) | Operations Intern | United States \(Remote\) | 11h | [Apply](https://jobs.ashbyhq.com/Clera/b45df272-e51b-44c6-a301-832c74aa46b0/application) |
-| [Hydrite](https://findyourrolefirst.click/companies/hydrite) | Technical Sales Intern | Cleveland, OH | 12h | [Apply](https://job-boards.greenhouse.io/hydritechemicalco/jobs/8517533) |
-| super\{set\} Hive Community | Podcast Operations & Audience Growth Intern | San Francisco, CA | 24h | [Apply](https://job-boards.greenhouse.io/superset/jobs/5520363008) |
+| [Codal](https://findyourrolefirst.click/companies/codal) | Sales Intern - Summer 2027 Internship | Chicago, IL | 16h | [Apply](https://codal.jobs?gh_jid=5520835008) |
+| [Clera](https://findyourrolefirst.click/companies/clera) | Operations Intern | United States \(Remote\) | 20h | [Apply](https://jobs.ashbyhq.com/Clera/b45df272-e51b-44c6-a301-832c74aa46b0/application) |
+| [Hydrite](https://findyourrolefirst.click/companies/hydrite) | Technical Sales Intern | Cleveland, OH | 21h | [Apply](https://job-boards.greenhouse.io/hydritechemicalco/jobs/8517533) |
 | [CLEAR - Corporate](https://findyourrolefirst.click/companies/clear-corporate) | Strategic Operations Intern | New York, New York, United States | 2d | [Apply](https://job-boards.greenhouse.io/clear/jobs/8506278) |
 | [CLEAR - Corporate](https://findyourrolefirst.click/companies/clear-corporate) | Revenue Operations Intern | New York, New York, United States | 2d | [Apply](https://job-boards.greenhouse.io/clear/jobs/8507392) |
 | [Attain Sports](https://findyourrolefirst.click/companies/attain-sports) | Summer 2027 Stadium Operations Intern - Frederick Keys | Frederick, MD | 5d | [Apply](https://job-boards.greenhouse.io/attainsports/jobs/5519817008) |
@@ -68,11 +68,13 @@ Want these the hour they're posted, for your role and city? [Find your role firs
 | [DFO Referrals](https://findyourrolefirst.click/companies/dfo-referrals) | Marine Operations Intern | New York City, NY | 5d | [Apply](https://job-boards.greenhouse.io/dforeferrals/jobs/6301897004) |
 | [Attain Sports](https://findyourrolefirst.click/companies/attain-sports) | Summer 2027 Marketing Intern - Frederick Keys | Frederick, MD | 5d | [Apply](https://job-boards.greenhouse.io/attainsports/jobs/5519769008) |
 | [Clera](https://findyourrolefirst.click/companies/clera) | Growth & Marketing Intern / New Graduate | San Francisco | 5d | [Apply](https://jobs.ashbyhq.com/Clera/e7f0b930-50a7-46cf-b926-aa2d6df39851/application) |
-| [Dataiku](https://findyourrolefirst.click/companies/dataiku) | Finance Intern, Tax, Treasury and Accounts Payable | United States, New York | 5d | [Apply](https://job-boards.greenhouse.io/dataiku/jobs/6304228004) |
-| [AppLovin](https://findyourrolefirst.click/companies/applovin) | Creator Operations Intern 🛂 | San Francisco, CA | 5d | [Apply](https://boards.greenhouse.io/applovin/jobs/4738367006?gh_jid=4738367006) |
+| [Dataiku](https://findyourrolefirst.click/companies/dataiku) | Finance Intern, Tax, Treasury and Accounts Payable | United States, New York | 6d | [Apply](https://job-boards.greenhouse.io/dataiku/jobs/6304228004) |
+| [AppLovin](https://findyourrolefirst.click/companies/applovin) | Creator Operations Intern 🛂 | San Francisco, CA | 6d | [Apply](https://boards.greenhouse.io/applovin/jobs/4738367006?gh_jid=4738367006) |
 | [Ulricareers](https://findyourrolefirst.click/companies/ulricareers) | Summer 2027 Marketing Intern - Fire Safety Research Institute | Columbia, MD | 6d | [Apply](https://ulse.wd5.myworkdayjobs.com/ulricareers/job/Columbia-MD/Summer-2027-Marketing-Intern---Fire-Safety-Research-Institute_JR1671-1) |
 | [Hadrian Automation](https://findyourrolefirst.click/companies/hadrian-automation) | Strategy & Operations Intern | Los Angeles, CA | 6d | [Apply](https://jobs.ashbyhq.com/hadrian-automation/5925a75f-1022-4ea0-8564-9a5ebbbe9210/application) |
 | [MongoDB](https://findyourrolefirst.click/companies/mongodb) | 2027 - Sales Intern, US 🛂 | Austin; New York City | 6d | [Apply](https://www.mongodb.com/careers/job/?gh_jid=8446166) |
+| [Taylormorrison](https://findyourrolefirst.click/companies/taylormorrison) | Sales Intern | AZ - Phoenix Division Office: 4900 N. Scottsdale Road, Suite | 7d | [Apply](https://taylormorrison.wd1.myworkdayjobs.com/taylormorrisoncareers/job/AZ---Phoenix-Division-Office-4900-N-Scottsdale-Road-Suite-2000-Scottsdale-AZ-85251/Sales-Intern_R0014656-1) |
+| [Taylormorrison](https://findyourrolefirst.click/companies/taylormorrison) | Finance Intern | AZ - Phoenix Division Office: 4900 N. Scottsdale Road, Suite | 7d | [Apply](https://taylormorrison.wd1.myworkdayjobs.com/taylormorrisoncareers/job/AZ---Phoenix-Division-Office-4900-N-Scottsdale-Road-Suite-2000-Scottsdale-AZ-85251/Finance-Intern_R0014660) |
 | [Selfhelp](https://findyourrolefirst.click/companies/selfhelp) | Credit Union Branch Operations Intern | FL-Apopka | 7d | [Apply](https://selfhelp.wd108.myworkdayjobs.com/self_help_careers/job/FL-Apopka/Credit-Union-Branch-Operations-Intern_R-100604) |
 | [Element Biosciences](https://findyourrolefirst.click/companies/element-biosciences) | Sales Operations Intern | San Diego - Headquarters | 7d | [Apply](https://job-boards.greenhouse.io/elementbiosciences/jobs/6293636004) |
 | [Clera](https://findyourrolefirst.click/companies/clera) | Strategic Operations Intern | San Francisco | 7d | [Apply](https://jobs.ashbyhq.com/Clera/c7034e21-ca7a-4df3-9c1c-7930849a8c1c/application) |
@@ -101,19 +103,19 @@ Want these the hour they're posted, for your role and city? [Find your role firs
 | [ATOMS Careers page](https://findyourrolefirst.click/companies/atoms-careers-page) | MBA Technical Strategy and Operations Intern | San Francisco, CA | 17d | [Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8980589002) |
 | [Phigroup](https://findyourrolefirst.click/companies/phigroup) | Marketing Intern | Tempe, AZ | 6d | [Apply](https://phigroup.wd12.myworkdayjobs.com/phihealthcareers/job/Tempe-AZ/Marketing-Intern_REQ002598) |
 | Goodie AI | Growth Marketing Intern | New York City | 18d | [Apply](https://jobs.ashbyhq.com/goodie-ai/e5761c53-41cc-42ee-bf6a-6029b643604a/application) |
-| [ZURU](https://findyourrolefirst.click/companies/zuru) | Toys / Sales Intern | Bentonville / United States | 18d | [Apply](https://jobs.ashbyhq.com/zuru/ce131172-be1c-4ae4-959a-6d7a3c04c7da/application) |
+| [ZURU](https://findyourrolefirst.click/companies/zuru) | Toys / Sales Intern | Bentonville / United States | 19d | [Apply](https://jobs.ashbyhq.com/zuru/ce131172-be1c-4ae4-959a-6d7a3c04c7da/application) |
 | [Amh](https://findyourrolefirst.click/companies/amh) | Brand Marketing Intern | Las Vegas, NV | 19d | [Apply](https://amh.wd12.myworkdayjobs.com/External_Careers/job/Las-Vegas-NV/Brand-Marketing-Intern_JR102496) |
 | [Menasha](https://findyourrolefirst.click/companies/menasha) | Finance Intern | Neenah, Wisconsin | 19d | [Apply](https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Neenah-Wisconsin/Finance-Intern_R16484) |
 | [Sephora](https://findyourrolefirst.click/companies/sephora) | Digital Marketing Intern | Düsseldorf, DE | 20d | [Apply](https://jobs.sephora.com/Germany/job/D%C3%BCsseldorf-Digital-Marketing-Intern/1380269455/) |
+| Oxford | Marketing Intern | Greenville, SC - Southern Tide Headquarters | 20d | [Apply](https://oxford.wd5.myworkdayjobs.com/southerntide/job/Greenville-SC---Southern-Tide-Headquarters/Marketing-Intern_R49980) |
 | [Tactile Medical](https://findyourrolefirst.click/companies/tactile-medical) | Product Marketing Intern | Minneapolis, Minnesota | 20d | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4539604009) |
-| [MongoDB](https://findyourrolefirst.click/companies/mongodb) | 2027 - Finance Intern, San Francisco 🛂 | San Francisco | 20d | [Apply](https://www.mongodb.com/careers/job/?gh_jid=8462946) |
-| [Minitab](https://findyourrolefirst.click/companies/minitab) | Marketing Intern- EMEA | Chicago, Illinois, United States | 20d | [Apply](https://job-boards.greenhouse.io/minitab/jobs/8228415003) |
+| [MongoDB](https://findyourrolefirst.click/companies/mongodb) | 2027 - Finance Intern, San Francisco 🛂 | San Francisco | 21d | [Apply](https://www.mongodb.com/careers/job/?gh_jid=8462946) |
 
 ## Software engineering
 
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
-| [Codal](https://findyourrolefirst.click/companies/codal) | Full Stack Software Engineer Intern - Summer 2027 Internship | Chicago, IL | 7h | [Apply](https://codal.jobs?gh_jid=5520773008) |
+| [Codal](https://findyourrolefirst.click/companies/codal) | Full Stack Software Engineer Intern - Summer 2027 Internship | Chicago, IL | 16h | [Apply](https://codal.jobs?gh_jid=5520773008) |
 | [Spscommerce](https://findyourrolefirst.click/companies/spscommerce) | Software Engineer Intern | US MN Minneapolis Office | 6d | [Apply](https://spscommerce.wd108.myworkdayjobs.com/sps/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001689-1) |
 | [Centerfield](https://findyourrolefirst.click/companies/centerfield) | Software Engineer Intern \(6-Month\) | Los Angeles, California | 7d | [Apply](https://jobs.ashbyhq.com/centerfield/05e6e18c-e4d6-41a2-bd47-32fe984aa8fb/application) |
 | [Copart](https://findyourrolefirst.click/companies/copart) | Software Engineering Intern 🛂 | Dallas, TX - Headquarters | 8d | [Apply](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR113335) |
@@ -130,6 +132,7 @@ Want these the hour they're posted, for your role and city? [Find your role firs
 | [Skydio](https://findyourrolefirst.click/companies/skydio) | Wireless Software Engineer Intern - Summer 2027 🛂 | San Mateo, California, United States | 14d | [Apply](https://jobs.ashbyhq.com/skydio/2282be30-b1b5-41d5-b0b3-d72215338639/application) |
 | Hypercubic | Founding Software Engineer \(Backend\) - Intern | San Francisco | 19d | [Apply](https://jobs.ashbyhq.com/hypercubic/3eccd189-8e95-4279-abf5-b790534fca2f/application) |
 | [Forward](https://findyourrolefirst.click/companies/forward) | Software Engineer Intern, Java – Apps Team | Santa Clara | 19d | [Apply](https://job-boards.greenhouse.io/forwardnetworks/jobs/8228746003) |
+| [Oclc](https://findyourrolefirst.click/companies/oclc) | Software Engineer Intern 🛂 | Dublin, OH / Hybrid | 20d | [Apply](https://oclc.wd1.myworkdayjobs.com/oclc_careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003995) |
 
 ---
 
