@@ -1,10 +1,10 @@
 # Summer 2027 internships (US): product, data, design, business and software
 
-### 86 open roles · 9 posted in the last 48 hours
+### 84 open roles · 9 posted in the last 48 hours
 
 Internships and co-ops in **product management, data and AI, design, business and marketing, and software**, posted in the last 3 weeks, read straight from more than 15,000 company career sites (Greenhouse, Lever, Ashby, Workday and the big tech career sites). **Updated every hour.** Most internship lists cover software only; this one covers the rest too.
 
-Last update: January 01, 2027, 03:17 UTC
+Last update: January 01, 2027, 11:53 UTC
 
 > [!TIP]
 > **Star this repo** to keep it handy. It rewrites itself every hour, newest roles on top.
@@ -16,8 +16,8 @@ Want these the hour they're posted, for your role and city? [Find your role firs
 ## Jump to
 
 - [Product management](#product-management) (3)
-- [Data, analytics and AI](#data-analytics-and-ai) (9)
-- [Design](#design) (3)
+- [Data, analytics and AI](#data-analytics-and-ai) (8)
+- [Design](#design) (2)
 - [Business, marketing and finance](#business-marketing-and-finance) (56)
 - [Software engineering](#software-engineering) (15)
 
@@ -33,8 +33,7 @@ Want these the hour they're posted, for your role and city? [Find your role firs
 
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
-| [Astera Labs Early Career - North America 2027](https://findyourrolefirst.click/companies/astera-labs-early-career-north-america-2027) | MRP Data Analyst Intern | San Jose, CA | 32h | [Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4767506005) |
-| [Haemonetics](https://findyourrolefirst.click/companies/haemonetics) | Service Org Analytics Intern \(Hybrid, Boston\) | Boston, MA | 2d | [Apply](https://haemonetics.wd5.myworkdayjobs.com/hae/job/Boston-MA/Service-Org-Analytics-Intern--Hybrid--Boston-_R11354) |
+| [Astera Labs Early Career - North America 2027](https://findyourrolefirst.click/companies/astera-labs-early-career-north-america-2027) | MRP Data Analyst Intern | San Jose, CA | 41h | [Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4767506005) |
 | [DFO Referrals](https://findyourrolefirst.click/companies/dfo-referrals) | Data & AI Intern | New York City, NY | 8d | [Apply](https://job-boards.greenhouse.io/dforeferrals/jobs/6301296004) |
 | [Waymo](https://findyourrolefirst.click/companies/waymo) | 2027 Summer Intern,  MS/PhD, Machine Learning Intern 🛂 | Mountain View, California | 9d | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8508232) |
 | [Airbnb](https://findyourrolefirst.click/companies/airbnb) | Data Science Intern, Guest & Host \(PhD\) 🛂 | San Francisco, CA | 10d | [Apply](https://careers.airbnb.com/positions/8506861?gh_jid=8506861) |
@@ -48,21 +47,20 @@ Want these the hour they're posted, for your role and city? [Find your role firs
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
 | [Oscar Health](https://findyourrolefirst.click/companies/oscar-health) | Product Design Intern | New York, New York, United States | 10d | [Apply](https://oscarhealth.com/careers/jobs?gh_jid=8484120) |
-| [Learfield](https://findyourrolefirst.click/companies/learfield) | Graphic Design Intern | Atlanta, GA | 14d | [Apply](https://learfield.wd5.myworkdayjobs.com/learfield/job/Atlanta-GA/Graphic-Design-Intern_R101703) |
 | [GoFundMe](https://findyourrolefirst.click/companies/gofundme) | Product Design Intern \(2027\) | San Francisco, CA | 17d | [Apply](https://job-boards.greenhouse.io/gofundme/jobs/8380503) |
 
 ## Business, marketing and finance
 
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
-| [Elite Dental Partners](https://findyourrolefirst.click/companies/elite-dental-partners) | Business Development Intern | Chicago, Illinois, United States | 6h | [Apply](https://job-boards.greenhouse.io/elitedentalpartnersllc/jobs/5342022007) |
-| [Rocket Lab Corporation](https://findyourrolefirst.click/companies/rocket-lab-corporation) | Spacecraft Operations Intern Summer 2027 | Long Beach, CA | 24h | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/8246867003) |
-| [Hrone](https://findyourrolefirst.click/companies/hrone) | Operations Intern | PAM-TONTITOWN, AR | 27h | [Apply](https://hrone.wd1.myworkdayjobs.com/pam_transport/job/PAM-TONTITOWN-AR/Operations-Intern_JR135261) |
-| [DFO Referrals](https://findyourrolefirst.click/companies/dfo-referrals) | Tax Operations Intern - Summer 2027 | Westport, CT | 29h | [Apply](https://job-boards.greenhouse.io/dforeferrals/jobs/6308071004) |
-| [DFO Referrals](https://findyourrolefirst.click/companies/dfo-referrals) | Programs and Operations Intern - Summer 2027 | Westport, CT | 29h | [Apply](https://job-boards.greenhouse.io/dforeferrals/jobs/6307425004) |
-| [Dalio Family Office](https://findyourrolefirst.click/companies/dalio-family-office) | Philanthropies Programs and Operations Intern - Summer 2027 | Westport, CT | 29h | [Apply](https://job-boards.greenhouse.io/marinomanagementllc/jobs/6307423004) |
-| [DFO Referrals](https://findyourrolefirst.click/companies/dfo-referrals) | Global Real Estate Operations Intern | Westport, CT | 29h | [Apply](https://job-boards.greenhouse.io/dforeferrals/jobs/6307979004) |
-| [DFO Referrals](https://findyourrolefirst.click/companies/dfo-referrals) | Finance & Accounting Operations Intern | Westport, CT | 29h | [Apply](https://job-boards.greenhouse.io/dforeferrals/jobs/6307864004) |
+| [Elite Dental Partners](https://findyourrolefirst.click/companies/elite-dental-partners) | Business Development Intern | Chicago, Illinois, United States | 15h | [Apply](https://job-boards.greenhouse.io/elitedentalpartnersllc/jobs/5342022007) |
+| [Rocket Lab Corporation](https://findyourrolefirst.click/companies/rocket-lab-corporation) | Spacecraft Operations Intern Summer 2027 | Long Beach, CA | 33h | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/8246867003) |
+| [Hrone](https://findyourrolefirst.click/companies/hrone) | Operations Intern | PAM-TONTITOWN, AR | 35h | [Apply](https://hrone.wd1.myworkdayjobs.com/pam_transport/job/PAM-TONTITOWN-AR/Operations-Intern_JR135261) |
+| [DFO Referrals](https://findyourrolefirst.click/companies/dfo-referrals) | Tax Operations Intern - Summer 2027 | Westport, CT | 37h | [Apply](https://job-boards.greenhouse.io/dforeferrals/jobs/6308071004) |
+| [DFO Referrals](https://findyourrolefirst.click/companies/dfo-referrals) | Programs and Operations Intern - Summer 2027 | Westport, CT | 37h | [Apply](https://job-boards.greenhouse.io/dforeferrals/jobs/6307425004) |
+| [Dalio Family Office](https://findyourrolefirst.click/companies/dalio-family-office) | Philanthropies Programs and Operations Intern - Summer 2027 | Westport, CT | 37h | [Apply](https://job-boards.greenhouse.io/marinomanagementllc/jobs/6307423004) |
+| [DFO Referrals](https://findyourrolefirst.click/companies/dfo-referrals) | Global Real Estate Operations Intern | Westport, CT | 38h | [Apply](https://job-boards.greenhouse.io/dforeferrals/jobs/6307979004) |
+| [DFO Referrals](https://findyourrolefirst.click/companies/dfo-referrals) | Finance & Accounting Operations Intern | Westport, CT | 38h | [Apply](https://job-boards.greenhouse.io/dforeferrals/jobs/6307864004) |
 | [Selfhelp](https://findyourrolefirst.click/companies/selfhelp) | Real Estate Commercial Property Marketing Intern | NC-Greensboro-Rev Mill | 2d | [Apply](https://selfhelp.wd108.myworkdayjobs.com/self_help_careers/job/NC-Greensboro-Rev-Mill/Real-Estate-Commercial-Property-Marketing-Intern_R-100601) |
 | [Amh](https://findyourrolefirst.click/companies/amh) | Utilities Operations Intern | Las Vegas, NV | 2d | [Apply](https://amh.wd12.myworkdayjobs.com/External_Careers/job/Las-Vegas-NV/Utilities-Operations-Intern_JR102513) |
 | [Aya Healthcare Inc.](https://findyourrolefirst.click/companies/aya-healthcare-inc) | Finance Intern \(Summer 2027\) | San Diego, CA | 2d | [Apply](https://www.ayahealthcare.com/corporate-careers/jobs/8521592?gh_jid=8521592) |
@@ -76,8 +74,8 @@ Want these the hour they're posted, for your role and city? [Find your role firs
 | [DFO Referrals](https://findyourrolefirst.click/companies/dfo-referrals) | Media Asset Operations Intern | New York City, NY | 8d | [Apply](https://job-boards.greenhouse.io/dforeferrals/jobs/6301916004) |
 | [DFO Referrals](https://findyourrolefirst.click/companies/dfo-referrals) | Marine Operations Intern | New York City, NY | 8d | [Apply](https://job-boards.greenhouse.io/dforeferrals/jobs/6301897004) |
 | [Attain Sports](https://findyourrolefirst.click/companies/attain-sports) | Summer 2027 Marketing Intern - Frederick Keys | Frederick, MD | 8d | [Apply](https://job-boards.greenhouse.io/attainsports/jobs/5519769008) |
-| [Dataiku](https://findyourrolefirst.click/companies/dataiku) | Finance Intern, Tax, Treasury and Accounts Payable | United States, New York | 8d | [Apply](https://job-boards.greenhouse.io/dataiku/jobs/6304228004) |
-| [AppLovin](https://findyourrolefirst.click/companies/applovin) | Creator Operations Intern 🛂 | San Francisco, CA | 8d | [Apply](https://boards.greenhouse.io/applovin/jobs/4738367006?gh_jid=4738367006) |
+| [Dataiku](https://findyourrolefirst.click/companies/dataiku) | Finance Intern, Tax, Treasury and Accounts Payable | United States, New York | 9d | [Apply](https://job-boards.greenhouse.io/dataiku/jobs/6304228004) |
+| [AppLovin](https://findyourrolefirst.click/companies/applovin) | Creator Operations Intern 🛂 | San Francisco, CA | 9d | [Apply](https://boards.greenhouse.io/applovin/jobs/4738367006?gh_jid=4738367006) |
 | [Ulricareers](https://findyourrolefirst.click/companies/ulricareers) | Summer 2027 Marketing Intern - Fire Safety Research Institute | Columbia, MD | 9d | [Apply](https://ulse.wd5.myworkdayjobs.com/ulricareers/job/Columbia-MD/Summer-2027-Marketing-Intern---Fire-Safety-Research-Institute_JR1671-1) |
 | [Hadrian Automation](https://findyourrolefirst.click/companies/hadrian-automation) | Strategy & Operations Intern | Los Angeles, CA | 9d | [Apply](https://jobs.ashbyhq.com/hadrian-automation/5925a75f-1022-4ea0-8564-9a5ebbbe9210/application) |
 | [MongoDB](https://findyourrolefirst.click/companies/mongodb) | 2027 - Sales Intern, US 🛂 | Austin; New York City | 9d | [Apply](https://www.mongodb.com/careers/job/?gh_jid=8446166) |
