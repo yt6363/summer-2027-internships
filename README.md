@@ -1,10 +1,10 @@
 # Summer 2027 internships (US): product, data, design, business and software
 
-### 80 open roles · 3 posted in the last 48 hours
+### 79 open roles · 2 posted in the last 48 hours
 
 Internships and co-ops in **product management, data and AI, design, business and marketing, and software**, posted in the last 3 weeks, read straight from more than 15,000 company career sites (Greenhouse, Lever, Ashby, Workday and the big tech career sites). **Updated every hour.** Most internship lists cover software only; this one covers the rest too.
 
-Last update: January 02, 2027, 01:43 UTC
+Last update: January 02, 2027, 08:34 UTC
 
 > [!TIP]
 > **Star this repo** to keep it handy. It rewrites itself every hour, newest roles on top.
@@ -16,9 +16,9 @@ Want these the hour they're posted, for your role and city? [Find your role firs
 ## Jump to
 
 - [Product management](#product-management) (2)
-- [Data, analytics and AI](#data-analytics-and-ai) (9)
+- [Data, analytics and AI](#data-analytics-and-ai) (10)
 - [Design](#design) (2)
-- [Business, marketing and finance](#business-marketing-and-finance) (53)
+- [Business, marketing and finance](#business-marketing-and-finance) (51)
 - [Software engineering](#software-engineering) (14)
 
 ## Product management
@@ -33,6 +33,7 @@ Want these the hour they're posted, for your role and city? [Find your role firs
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
 | [Astera Labs Early Career - North America 2027](https://findyourrolefirst.click/companies/astera-labs-early-career-north-america-2027) | MRP Data Analyst Intern | San Jose, CA | 2d | [Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4767506005) |
+| [Haemonetics](https://findyourrolefirst.click/companies/haemonetics) | Service Org Analytics Intern \(Hybrid, Boston\) | Boston, MA | 3d | [Apply](https://haemonetics.wd5.myworkdayjobs.com/hae/job/Boston-MA/Service-Org-Analytics-Intern--Hybrid--Boston-_R11354) |
 | Fhlbtopeka | Data Management and Analytics Intern | Topeka, Kansas | 4d | [Apply](https://fhlbtopeka.wd1.myworkdayjobs.com/fhlbt/job/Topeka-Kansas/Data-Management-and-Analytics-Intern_JR100410) |
 | [DFO Referrals](https://findyourrolefirst.click/companies/dfo-referrals) | Data & AI Intern | New York City, NY | 9d | [Apply](https://job-boards.greenhouse.io/dforeferrals/jobs/6301296004) |
 | [Waymo](https://findyourrolefirst.click/companies/waymo) | 2027 Summer Intern,  MS/PhD, Machine Learning Intern 🛂 | Mountain View, California | 10d | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8508232) |
@@ -53,9 +54,9 @@ Want these the hour they're posted, for your role and city? [Find your role firs
 
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
-| [Clera](https://findyourrolefirst.click/companies/clera) | Growth & Marketing Intern / New Graduate | San Francisco | 13h | [Apply](https://jobs.ashbyhq.com/Clera/220318b0-3382-4e64-a38c-7e830ebd6290/application) |
-| [Elite Dental Partners](https://findyourrolefirst.click/companies/elite-dental-partners) | Business Development Intern | Chicago, Illinois, United States | 29h | [Apply](https://job-boards.greenhouse.io/elitedentalpartnersllc/jobs/5342022007) |
-| [Rocket Lab Corporation](https://findyourrolefirst.click/companies/rocket-lab-corporation) | Spacecraft Operations Intern Summer 2027 | Long Beach, CA | 47h | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/8246867003) |
+| [Clera](https://findyourrolefirst.click/companies/clera) | Growth & Marketing Intern / New Graduate | San Francisco | 19h | [Apply](https://jobs.ashbyhq.com/Clera/220318b0-3382-4e64-a38c-7e830ebd6290/application) |
+| [Elite Dental Partners](https://findyourrolefirst.click/companies/elite-dental-partners) | Business Development Intern | Chicago, Illinois, United States | 36h | [Apply](https://job-boards.greenhouse.io/elitedentalpartnersllc/jobs/5342022007) |
+| [Rocket Lab Corporation](https://findyourrolefirst.click/companies/rocket-lab-corporation) | Spacecraft Operations Intern Summer 2027 | Long Beach, CA | 2d | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/8246867003) |
 | [Hrone](https://findyourrolefirst.click/companies/hrone) | Operations Intern | PAM-TONTITOWN, AR | 2d | [Apply](https://hrone.wd1.myworkdayjobs.com/pam_transport/job/PAM-TONTITOWN-AR/Operations-Intern_JR135261) |
 | [DFO Referrals](https://findyourrolefirst.click/companies/dfo-referrals) | Tax Operations Intern - Summer 2027 | Westport, CT | 2d | [Apply](https://job-boards.greenhouse.io/dforeferrals/jobs/6308071004) |
 | [DFO Referrals](https://findyourrolefirst.click/companies/dfo-referrals) | Programs and Operations Intern - Summer 2027 | Westport, CT | 2d | [Apply](https://job-boards.greenhouse.io/dforeferrals/jobs/6307425004) |
@@ -68,8 +69,8 @@ Want these the hour they're posted, for your role and city? [Find your role firs
 | [Codal](https://findyourrolefirst.click/companies/codal) | Sales Intern - Summer 2027 Internship | Chicago, IL | 4d | [Apply](https://codal.jobs?gh_jid=5520835008) |
 | [Clera](https://findyourrolefirst.click/companies/clera) | Operations Intern | United States \(Remote\) | 4d | [Apply](https://jobs.ashbyhq.com/Clera/b45df272-e51b-44c6-a301-832c74aa46b0/application) |
 | [Hydrite](https://findyourrolefirst.click/companies/hydrite) | Technical Sales Intern | Cleveland, OH | 4d | [Apply](https://job-boards.greenhouse.io/hydritechemicalco/jobs/8517533) |
-| [CLEAR - Corporate](https://findyourrolefirst.click/companies/clear-corporate) | Strategic Operations Intern | New York, New York, United States | 5d | [Apply](https://job-boards.greenhouse.io/clear/jobs/8506278) |
-| [CLEAR - Corporate](https://findyourrolefirst.click/companies/clear-corporate) | Revenue Operations Intern | New York, New York, United States | 5d | [Apply](https://job-boards.greenhouse.io/clear/jobs/8507392) |
+| [CLEAR - Corporate](https://findyourrolefirst.click/companies/clear-corporate) | Strategic Operations Intern | New York, New York, United States | 6d | [Apply](https://job-boards.greenhouse.io/clear/jobs/8506278) |
+| [CLEAR - Corporate](https://findyourrolefirst.click/companies/clear-corporate) | Revenue Operations Intern | New York, New York, United States | 6d | [Apply](https://job-boards.greenhouse.io/clear/jobs/8507392) |
 | [Attain Sports](https://findyourrolefirst.click/companies/attain-sports) | Summer 2027 Stadium Operations Intern - Frederick Keys | Frederick, MD | 9d | [Apply](https://job-boards.greenhouse.io/attainsports/jobs/5519817008) |
 | [DFO Referrals](https://findyourrolefirst.click/companies/dfo-referrals) | Business Operations Intern | New York City, NY | 9d | [Apply](https://job-boards.greenhouse.io/dforeferrals/jobs/6301920004) |
 | [DFO Referrals](https://findyourrolefirst.click/companies/dfo-referrals) | Media Asset Operations Intern | New York City, NY | 9d | [Apply](https://job-boards.greenhouse.io/dforeferrals/jobs/6301916004) |
@@ -93,16 +94,14 @@ Want these the hour they're posted, for your role and city? [Find your role firs
 | [Arcesium LLC](https://findyourrolefirst.click/companies/arcesium-llc) | Corporate Marketing Intern | New York | 15d | [Apply](https://job-boards.greenhouse.io/arcesiumllc/jobs/5326014007) |
 | [Stripe](https://findyourrolefirst.click/companies/stripe) | Finance & Strategy Intern 🛂 | San Francisco, New York | 15d | [Apply](https://stripe.com/jobs/search?gh_jid=8496305) |
 | [InterSystems](https://findyourrolefirst.click/companies/intersystems) | Sales Operations Intern 🛂 | Boston, MA | 15d | [Apply](https://job-boards.greenhouse.io/intersystems/jobs/8237330003) |
-| [Hudl](https://findyourrolefirst.click/companies/hudl) | Sales Intern | Lincoln, NE, United States | 15d | [Apply](https://job-boards.greenhouse.io/hudl/jobs/8487381) |
+| [Hudl](https://findyourrolefirst.click/companies/hudl) | Sales Intern | Lincoln, NE, United States | 16d | [Apply](https://job-boards.greenhouse.io/hudl/jobs/8487381) |
 | [Cartech](https://findyourrolefirst.click/companies/cartech) | Operations Finance Intern | Latrobe, PA | 16d | [Apply](https://cartech.wd5.myworkdayjobs.com/ctcexternal/job/Latrobe-PA/Operations-Finance-Intern_27115) |
-| [Xenergy](https://findyourrolefirst.click/companies/xenergy) | Operations Intern | Oak Ridge, TN | 16d | [Apply](https://xenergy.wd5.myworkdayjobs.com/x-energyus/job/Oak-Ridge-TN/Operations-Intern_R101529-2) |
 | Tbkbank | Compliance Innovation & Operations Intern | Dallas, TX | 16d | [Apply](https://tbkbank.wd1.myworkdayjobs.com/tfin/job/Dallas-TX/Compliance-Innovation---Operations-Intern_REQ-5153) |
 | Nory | Marketing Intern \(US\) | New York | 16d | [Apply](https://jobs.ashbyhq.com/nory/0f394cd4-a663-4608-a1da-2aa45e4adaa2/application) |
 | [AMOREPACIFIC US, INC](https://findyourrolefirst.click/companies/amorepacific-us-inc) | LANEIGE Social Media Marketing Intern | New York NY | 16d | [Apply](https://job-boards.greenhouse.io/amorepacificusinc/jobs/4556337009) |
 | [Corcept Therapeutics](https://findyourrolefirst.click/companies/corcept-therapeutics) | Clinical Operations Intern | Redwood City, California, United States | 17d | [Apply](https://www.corcept.com/careers/current-opportunities/?gh_jid=6292418004) |
 | [Corcept Therapeutics](https://findyourrolefirst.click/companies/corcept-therapeutics) | Clinical Trial Safety Operations Intern | Redwood City, California, United States | 17d | [Apply](https://www.corcept.com/careers/current-opportunities/?gh_jid=6290456004) |
 | [Corcept Therapeutics](https://findyourrolefirst.click/companies/corcept-therapeutics) | Development Operations Intern | Redwood City, California, United States | 17d | [Apply](https://www.corcept.com/careers/current-opportunities/?gh_jid=6290290004) |
-| [Pgatour](https://findyourrolefirst.click/companies/pgatour) | Golf Operations Intern \(Full Time\) | Memphis, TN | 18d | [Apply](https://pgatour.wd5.myworkdayjobs.com/tpcexternal/job/Memphis-TN/Golf-Operations-Intern--Full-Time-_R015752) |
 | Empire State Realty Trust | OTA Sales Intern | New York, New York, United States | 18d | [Apply](https://jobs.lever.co/esrtreit/d6b5fe16-474c-4a48-8433-6f6151e429c0/apply) |
 | [Amh](https://findyourrolefirst.click/companies/amh) | HOA Operations Intern | Las Vegas, NV | 19d | [Apply](https://amh.wd12.myworkdayjobs.com/External_Careers/job/Las-Vegas-NV/HOA-Operations-Intern_JR102512) |
 | [Amazon](https://findyourrolefirst.click/companies/amazon) | Marketing Intern - Fauna Robotics, Summer 2027 🛂 | New York, New York, USA | 19d | [Apply](https://account.amazon.jobs/jobs/10628252/apply) |
